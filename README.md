@@ -1,1 +1,1 @@
-Código realizado com a finalidade de estudo, a partir da lista de exercícios do professor Nelson, disponibilizada no curso de POO em Java.
+Código realizado com a finalidade de estudo, a partir da lista de exercícios do professor Nélio, disponibilizada no curso de POO em Java.
